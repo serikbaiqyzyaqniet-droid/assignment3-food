@@ -1,0 +1,45 @@
+/* 1. Стили для заголовка Food, LLC */
+.navbar-brand {
+    font-size: 1.5em;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+/* 2. Стили для наших блоков с меню */
+.content-box {
+    background-color: #999999;
+    /* Серый фон как в примере */
+    border: 2px solid black;
+    padding: 15px;
+    margin: 15px 0;
+    position: relative;
+    /* Заставляем страницу скроллиться (условие задания) */
+    min-height: 800px;
+}
+
+/* 3. Оформление подзаголовков (Chicken, Beef, Sushi) */
+h2 {
+    background-color: #d59563;
+    /* Цвет 'Tan' для заголовка внутри блока */
+    border: 2px solid black;
+    width: 150px;
+    position: absolute;
+    top: -2px;
+    right: -2px;
+    margin: 0;
+    padding: 5px;
+    font-weight: bold;
+}
+
+/* 4. Текст внутри блоков */
+p {
+    margin-top: 50px;
+    font-family: Arial, sans-serif;
+    color: white;
+}
+
+/* 5. Чтобы пункты меню в мобилке были по центру */
+.navbar-nav .nav-item {
+    text-align: center;
+    border-bottom: 1px solid #ddd;
+}
